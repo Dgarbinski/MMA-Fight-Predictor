@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dgarbinski.github.io/MMA-Fight-Predictor/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://dgarbinski.github.io/MMA-Fight-Predictor/ufc-fight-predictions.html</loc>
@@ -57,6 +57,9 @@
   </url>
   <url>
     <loc>https://dgarbinski.github.io/MMA-Fight-Predictor/ufc-fight-night-ewert-vs-pinas-predictions.html</loc>
-    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://dgarbinski.github.io/MMA-Fight-Predictor/ufc-13-dec-2026-predictions.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
